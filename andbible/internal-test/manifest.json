@@ -1,0 +1,9 @@
+{
+ "name": "AndBible Internal Test",
+ "description": "Modules for internal testing, maintained by AndBible development team",
+ "manifestUrl": "https://andbible.github.io/data/andbible/internal-test/manifest.json",
+ "type": "sword-https",
+ "host": "andbible.github.io",
+ "catalogDirectory": "/data/andbible/internal-test",
+ "packageDirectory": "/data/andbible/internal-test/zip"
+}
