@@ -1,9 +1,0 @@
-{
- "name": "AndBible Strongs Test",
- "description": "Test repository for Strong's number add-ons, maintained by AndBible development team",
- "manifestUrl": "https://andbible.github.io/data/andbible/strongs-test/manifest.json",
- "type": "sword-https",
- "host": "andbible.github.io",
- "catalogDirectory": "/data/andbible/strongs-test",
- "packageDirectory": "/data/andbible/strongs-test/zip"
-}
